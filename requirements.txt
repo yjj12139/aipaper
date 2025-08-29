@@ -1,0 +1,9 @@
+streamlit
+PyMuPDF
+arxiv
+pyvirtualdisplay
+openai
+wordcloud
+matplotlib
+sentence-transformers
+scikit-learn
